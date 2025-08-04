@@ -1,0 +1,49 @@
+
+ @media screen and (max-width:992px) {
+
+   .navbar-nav {
+     background-color:white ;
+
+   }
+
+   #navbarNavDropdown .nav-link {
+     color: black;
+     padding: 15px;
+   }
+
+   #navbarNavDropdown .nav-link:hover {
+     color: #0062d3;
+   }
+
+   #home a.nav-link::after {
+     width: 0%;
+     height: 0px;
+
+     visibility: hidden;
+   }
+
+   .nav-item a.nav-link:hover::after {
+     width: 0%;
+
+     visibility: hidden;
+
+
+   }
+
+   .dropend:hover>ul {
+     opacity: 0;
+
+   }
+
+   .dropdown:hover>ul {
+
+     opacity: 0;
+
+   }
+#contact
+{
+    .contact-icons{
+        margin-bottom: 50px;
+    }
+}
+ }
